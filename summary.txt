@@ -1,0 +1,106 @@
+Matthew Martin
+xxx.xxx.xxxx
+dubnyk@protonmail.com · linkedin.com/in/martin-is
+CLEARANCE
+TS/SCI
+PROFESSIONAL SUMMARY
+GIAC certified cybersecurity professional experienced in network and endpoint security, risk management, and
+real-time threat analysis. Demonstrates hands-on expertise in SIEM configuration, incident response, and
+vulnerability assessment through rigorous training and practical application. Combines technical skills with
+leadership and clear communication to support effective security operations.
+COMPETENCIES & SKILLS
+Technical: Network scanning, Defense-in-depth, Patching, TCP/IP, DNS, Firewalls, VPN, Windows AD/Entra
+ID, vSphere, Common hacker methodologies and counter measures, CIS Controls
+Tools: Tcpdump, Wireshark, Snort, zeek, SiLK, Nmap, Metasploit, Hashcat, ELK, Volatility, MemProcFS
+Hardware/OS: Cisco routers and switches, Palo Alto Firewalls/PAN-OS, Windows, Unix/Linux
+Languages: Python, bash, PowerShell
+Functional: Documentation, Training, Oral and written communication, Translating technical jargon to non
+technical users, Analysis, Complex problem-solving, Risk Management
+EDUCATION
+SANS Technology Institute, Bachelor of Science, Applied Cybersecurity
+· Graduated: 9/09/2025
+· GPA:3.91
+Valencia College, Associate in Science, Cybersecurity and Network Engineering
+· Graduated: 8/01/2023
+· GPA:3.96
+CERTIFICATIONS
+GIAC Certifications: Certified Forensic Analyst (GCFA); Continuous Monitoring (GMON); Certified Intrusion
+Analyst (GCIA); Certified Incident Handler (GCIH); Response and Industrial Defense (GRID); Security
+Essentials (GSEC); Information Security Fundamentals (GISF); Python Coder (GPYC); Foundational
+Cybersecurity Technologies (GFACT)
+INE Security: Junior Penetration Tester (eJPT)
+Amazon: AWS Certified Cloud Practitioner (CCP)
+CYBERPROJECTS&ENGAGEMENT
+TryHackMe Industrial Intrusion CTF 2025: Participated in Industrial Control Systems (ICS) Security
+Challenges
+· Successfully manipulated a Node-RED dashboard to control an industrial gate, demonstrating practical
+skills in OT security and web-based enumeration.
+· Applied tools like Nmap to investigate network services and protocols such as Modbus, enhancing
+expertise in securing critical infrastructure.
+· Practiced reconnaissance and vulnerability assessment in a simulated water control facility,
+strengthening foundational cybersecurity knowledge.
+NCL Spring 2024: Finished in the 97th Percentile in the Individual games and 100th Percentile in the Team
+games
+· Placed 3rd overall in Network Traffic Analysis utilizing tcpdump and wireshark to analyze traffic of a
+compromised Telnet server.
+· Identified and extracted sensitive information from a computer network and analyzed a packet capture
+between routers exchanging OSPF info to create a report on the network configuration.
+· Conducted in-depth analysis of data transfer logs, effectively identifying anomalies and uncovering
+potential insider threats.
+· Analyzed SSH server logs to detect and mitigate compromise attempts by threat actors.
+NSACodebreaker Challenge 2024: Completed Tasks 1-2
+· Analyzed procurement data (shipping.db) for fraud and hashed forensic backups (archive.tar.bz2) for
+incident response, using Wireshark and Python.
+Home Lab
+· AzureVM/WebAppDeployment with Hardening of the webservice by creating an Application
+Gateway and WAF with Logging enabled.
+· AWSEC2Deployment and Hardening in both Windows and Linux environments, using CIS’s Secure
+Configuration benchmarks.
+· Implemented LAN compartmentalization to enhance network security and, concurrently deployed an
+IDS system for real-time monitoring of network traffic (Snort).
+· SetupaCowrie Honeypot to log and track various attacks(Webserver, SSH/Telnet, Firewall) coming
+into the network.
+EXPERIENCE
+Cyber Mission Specialist, Booz Allen Hamilton
+Mar 2026- Present
+· Partner with system owners to implement and document NIST SP 800-53 Rev. 5 controls.
+· Lead RMF execution, including developing and maintaining SSP, POA&M, Security Assessment Reports, and Continuous Monitoring.
+· Coordinate vulnerability and configuration management.
+· Limited knowledge on Cross Domain Solutions(CDS) and understand RAIN(Redundent, Always Invoked, Independent Implemepations, Non Bypassable) and the foundational concepts related to CDS systems that include, Defense in Depth, Secure by Design, Principle of LEast Privledge, Principle of least knowledge, Principle of least funcationality.
+· Limited knowledge of Raise the Bar(RTB)
+Apprentice Handler– Intern, Internet Storm Center (SANS Institute)
+Mar 2025- Aug 2025
+· Monitored and analyzed emerging cybersecurity threats under the mentorship of senior handlers,
+contributing to real-time threat intelligence reports that enhance community awareness and
+preparedness.
+· Configured and deployed a Security Information and Event Management (SIEM) system (ELK),
+enabling centralized logging and analysis of network security events to identify potential incidents.
+Identity and Access Management Consultant– Intern, Adrien Love Investment Inc Jun 2024- Aug 2024
+· Conducted audits of employee permissions to identify and mitigate access risks, ensuring compliance
+with security policies.
+· Collaborated on designs and implementations of access control strategies adhering to the principle of
+least privilege, reducing potential security vulnerabilities.
+· Engagedwith management to gather feedback and identify opportunities for improving user experience
+in access management workflows.
+Explosive Ordnance Disposal Technician, US Navy
+Jun 2011– Jun 2021
+· Performed Post Blast Analysis, gaining expertise in evidence collection, chain of custody procedures,
+and conducting thorough root cause analysis of explosive incidents.
+· Collaborated in the research and development initiatives aimed at creating innovative tools and
+technologies within the explosive engineering domain.
+· Developed training plans for the Naval Special Warfare, Army Special Forces Engineers, and Rhode
+Island State Police in IED TTPs, Post Blast Analysis, and Underwater Demolition procedures.
+· Managedthe maintenance and calibration of 161 items of critical equipment, bringing total readiness
+from 80% to 92%.
+· Implemented rigorous risk management protocols, enabling in the safe disposal of more than 50
+ordnance items.
+· Facilitated the deployment of signal collection systems by overseeing the setup and configuration
+processes, while also ensuring the safe and timely arrival of the team to the operational site.
+· Actedas aSubject Matter Expert on various Electronic Countermeasure tools and tactics, providing
+guidance and support during training and deployments.
+Aviation Support Equipment Technician, US Navy
+Jan 2008– May 2011
+· Performed maintenance, upkeep and repair of 458 pieces of equipment including cryogenic, mobile
+electric power plants, tractors, jacks and other support equipment.
+· Logged240 hours performing hydraulic contamination tests.
+· NamedFRCSoutheast Technician of the month for July 2010
